@@ -1,0 +1,71 @@
+# MEMORIA DE SESIONES: SPRINT 2
+
+**Duración:** 5 semanas (21 de octubre de 2026 - 24 de noviembre de 2026)
+
+**Objetivo del Sprint:** Desarrollar el diseño del sistema a partir de los requisitos y casos de uso definidos en la Entrega 1, elaborando los modelos necesarios para representar la estructura estática del sistema, el diseño físico de datos, sus componentes y las interacciones dinámicas entre sus elementos.
+
+### Composición del Scrum Team
+
+Se mantiene la estructura del Scrum Team establecida al inicio del proyecto:
+- **Scrum Master**: Álvaro Reinoso Alvarado
+- **Product Owner**: Macarena Sopranzetti
+- **Developers**: Rulin Liu, Javier Acedo Moreno, Benito Marchante Vento, Álvaro Reinoso Alvarado, Macarena Sopranzetti,Youssef Merroun
+
+> **Nota**: Tanto el Scrum Master como el Product Owner continúan participando activamente como Developers en la realización de los modelos y resolución de tareas a lo largo de este sprint.
+
+## Sprint Planning (Sesión 1 - 21/10/2026)
+
+En esta primera sesión se revisaron las calificaciones y el feedback de las presentaciones de la primera entrega. Se organizó la evaluación interna de los miembros del equipo mediante el método de las bolas y se acordó realizar la valoración al resto de grupos de forma conjunta para que sea enviada por la Product Owner.
+
+Para este segundo Sprint se estableció una planificación de trabajo orientada a completar aproximadamente un diagrama por semana. Se revisó cómo enfocar los Diagramas de Secuencia, acordando que la prioridad inmediata es identificar y definir las entidades y relaciones base a partir de los casos de uso para abordar el diseño de datos y el modelo estructural.
+
+- Tarea 1: Realización individual de la evaluación interna del equipo (método de las bolas). (Todos)
+- Tarea 2: Puesta en común con la Product Owner de las valoraciones al resto de grupos para su envío. (Todos)
+- Tarea 3: Elaboración individual por parte de cada Developer de una propuesta de Diagrama Entidad-Relación inicial (identificando entidades y relaciones, sin añadir métodos). Objetivo: Subir diagramas Entidad-Relación en PlantUML al repositorio (Todos)
+- Tarea 4: Puesta en común de los diagramas para revisar las propuestas individuales y consolidar la versión final del diagrama con el Scrum Master. (Todos)
+- Tarea 5: Realización de la propuesta final del Diagrama de Entidad-Relación (Scrum Master)
+- Tarea 6: Elaboración del Diagrama de Clases siguiendo la metodología de los anteriores con propuestas individuales (Developers y Product Owner)
+- Tarea 7: Puesta en común de los diagramas de clases para revisar las propuestas individuales y consolidar la versión final del diagrama con el Scrum Master. (Todos)
+- Tarea 8: Realización de la propuesta final del Diagrama de Clases (Scrum Master)
+- Tarea 9: Elaboraciones individuales de Diagramas de Secuencia (Developers y Product Owner)
+- Tarea 10: Realización de los Diagramas de Secuencia definitivos para cada caso de uso (Scrum Master)
+- Tarea 11: Elaboración individual del Diagrama de Arquitectura/Componentes. (Product Owner y Developers)
+- Tarea 12: Realización de la propuesta final del Diagrama de Arquitectura definitivo (Scrum Master)
+- Tarea 13: Elaborar presentación PDF/PowerPoint para la exposición donde se incluyan los distintos diagramas y una breve explicación sobre ellos. (Developers)
+- Tarea 14: Actualización de la Memoria de sesiones. (Developers)
+
+En esta primera sesión, hemos llevado a cabo las tareas 1 y 2, y por lo tanto, las damos por finalizadas. Las tareas 3 y 4 son las que se dejan encaminadas para terminarlas en la siguiente reunión, para que el Scrum Master pueda realizar la tarea 5.
+
+## Backlog Refinement (Sesión 2 - 28/10/2026)
+
+En la segunda sesión de este segundo sprint, se pusieron en común las distintas propuestas de los Diagramas Entidad-Relación donde cada Developer explicó su diagrama y su composición, así como el porqué de las entidades y relaciones que había incluido. 
+
+Posteriormente, el equipo se puso a buscar posibles mejoras y cambios a incluir en el diagrama final, que una vez discutido, se encargará el Scrum Master de perfeccionarlo y subirlo a la plataforma con el objetivo de desarrollar el Diagrama de Clase en base al de Entidad-Relación.
+
+Por último, al igual que en la anterior reunión, se propuso la realización de un Diagrama de Clase basándose en el Diagrama de Entidad-Relación definitivo, donde se incluyan Clases, atributos, relaciones y métodos.
+
+En cuanto a las tareas propuestas, damos por terminadas las tareas 3, 4 y 5. La evaluación de estas tareas es satisfactoria, cumpliéndose siempre el plazo de trabajo y con implicación de algunos de los developers en la realización de las tareas. Al igual que en la sesión anterior, ponemos en marcha las tareas 6, 7 y 8 para al final de la semana siguiente, tras la siguiente sesión, tenerlas terminadas.
+
+## Backlog Refinement (Sesión 3 - 04/11/2026)
+
+En esta sesión, se pusieron en común las distintas propuestas de los Diagramas de Clase, donde cada Desarrollador explicó la parte que había realizado. Dado que las relaciones ya estaban definidas, la exposición se centró en detallar los atributos, los métodos (o funciones) y la justificación de en qué clase debía incluirse cada uno de estos elementos.
+
+Posteriormente, el equipo debatió posibles mejoras y cambios a incluir en el modelo final. Una vez discutidos todos los puntos, el Scrum Master se encargará de unificar, perfeccionar y subir la versión definitiva del Diagrama de Clase a la plataforma.
+
+Por último, se acordó que la próxima semana no habrá reunión práctica. Para la sesión de la semana siguiente, se propuso la realización de los Diagramas de Secuencia y los Diagramas de Arquitectura. Para ello, el Scrum Master se encargará de asignar los casos de uso correspondientes a cada integrante. Se estableció que cada miembro realizará 12 diagramas, garantizando así que cada caso de uso cuente con al menos dos versiones distintas para poder compararlas y facilitar la elaboración de los diagramas finales.
+
+Por lo tanto, quedan terminadas las tareas 6, 7 y 8. Por otro lado, ponemos en marcha las tareas 9, 10, 11 y 12 con el objetivo de agilizar el desarrollo de estas y de avanzar a un buen ritmo en estas semanas sin reunión intermedia.
+
+## Backlog Refinement y Sprint Retrospective (Sesión 4 - 18/11/2026)
+
+En la cuarta sesión, se dieron por terminadas las tareas 9 y 10 donde cada desarrollador, durante el periodo entre una sesión y la siguiente, subió al repositorio los 12 diagramas de secuencia que se repartieron en la sesión anterior y el Scrum Master revisó cada uno de ellos para buscar los aspectos positivos de cada uno y realizar la versión definitiva de un diagrama de secuencia para cada uno de los 18 casos de uso que se definieron en el primer Sprint.
+
+Una vez con los diagramas definidos, también se pusieron en común las propuestas individuales de Diagramas de Componentes, dando por finalizada la tarea 11. De cara al desarrollo de la tarea 12, el Scrum Master realizará el diagrama definitivo basándose en las distintas propuestas.
+
+También se pensó el flujo a seguir para preparar la presentación de cara a la exposición de cara a dar por finalizada la tarea 13. Se estableció cómo sería el orden que debe seguir la presentación, que elementos incluir y cuál será la estrategia a seguir en la exposición.
+
+Por último, también se habló sobre dejar terminada la tarea 14, correspondiente a la memoria Scrum con las respectivas sesiones de este segundo Sprint. De esta manera, ya habremos cubierto todas las tareas.
+
+### Sprint Retrospective
+
+Al final de esta sesión, teniendo en cuenta que no hay más sesiones antes de la exposición, se evaluó el flujo de trabajo que ha seguido el equipo durante este segundo sprint, evaluando la realización de las distintas tareas en el periodo de tiempo definido para cada una de ellas. Al igual que en el primer Sprint, las tareas se llevaron a cabo satisfactoriamente y dentro de los plazos correspondientes, por lo tanto, la estrategia adoptada de elaboraciones individuales y posterior puesta en común volvió a ser eficaz en este segundo Sprint. 

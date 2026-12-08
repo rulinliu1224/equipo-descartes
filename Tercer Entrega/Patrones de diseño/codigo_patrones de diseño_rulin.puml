@@ -1,0 +1,249 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle folder
+skinparam linetype polyline
+skinparam nodesep 22
+skinparam ranksep 30
+
+package "Usuarios y permisos" {
+  class UsuarioOperativo {
+    + tienePermiso(p : Permiso) : boolean
+    + solicitarAprobacion(motivo : String, cantidad : double) : Aprobacion
+    + generarFactura(c : Cliente, fechaEmision : Date, fechaVencimiento : Date) : Factura
+  }
+  class Administrador {
+    + crearUsuario(u : UsuarioOperativo) : void
+    + asignarPermiso(u : UsuarioOperativo, p : Permiso) : void
+  }
+  class Superadministrador {
+    + configurarSistema() : void
+    + consultarEstadoSistema() : String
+  }
+  class Permiso
+  class UsuarioPermiso
+
+  ' Proxy
+  interface ServicioOperacionesSistema {
+    + ejecutar() : void
+  }
+  class ProxyControlAcceso {
+    + verificarPermiso() : boolean
+    + ejecutar() : void
+  }
+
+  UsuarioOperativo <|-- Administrador
+  Administrador <|-- Superadministrador
+  UsuarioOperativo "0..*" -- "0..*" Permiso : tiene
+  (UsuarioOperativo, Permiso) .. UsuarioPermiso
+  ServicioOperacionesSistema <|.. ProxyControlAcceso
+  ProxyControlAcceso --> UsuarioOperativo
+}
+
+package "Control y seguimiento" {
+  class Aprobacion {
+    + aprobar() : void
+    + rechazar(comentario : String) : void
+    + estaPendiente() : boolean
+  }
+  ' Command
+  interface ComandoOperacion {
+    + ejecutar() : void
+  }
+  class EmitirFacturaComando
+  class CambiarSuscripcionComando
+
+  class Informe {
+    + generar(desde : Date, hasta : Date) : void
+    + exportarCSV() : File
+    + exportarPDF() : File
+  }
+  ' Template Method (informes)
+  abstract class ExportadorInforme {
+    + exportar() : File
+  }
+  class ExportadorCSV
+  class ExportadorPDF
+
+  class Incidencia {
+    + ponerEnCurso() : void
+    + cerrar() : void
+    + reabrir() : void
+    + actualizarEstado(nuevoEstado : String) : void
+  }
+  ' State (incidencia)
+  interface EstadoIncidencia
+  class IncidenciaAbierta
+  class IncidenciaEnCurso
+  class IncidenciaCerrada
+
+  class Historial {
+    + registrar(accion : String) : void
+  }
+  ' Observer
+  interface SujetoEvento {
+    + agregarObservador() : void
+    + notificar() : void
+  }
+  interface ObservadorEvento {
+    + actualizar(evento : String) : void
+  }
+
+  Aprobacion "1" o-- "0..*" ComandoOperacion
+  ComandoOperacion <|.. EmitirFacturaComando
+  ComandoOperacion <|.. CambiarSuscripcionComando
+  ExportadorInforme --> Informe
+  ExportadorInforme <|-- ExportadorCSV
+  ExportadorInforme <|-- ExportadorPDF
+  Incidencia --> EstadoIncidencia
+  EstadoIncidencia <|.. IncidenciaAbierta
+  EstadoIncidencia <|.. IncidenciaEnCurso
+  EstadoIncidencia <|.. IncidenciaCerrada
+  ObservadorEvento <|.. Historial
+  SujetoEvento --> ObservadorEvento
+}
+
+package "Clientes y suscripciones" {
+  class Cliente {
+    + darDeAlta() : void
+    + darDeBaja() : void
+    + reactivar() : void
+    + calcularDeuda() : double
+    + recalcularDeuda() : double
+    + consultarFacturas() : List<Factura>
+    + {static} importarCSV(fichero : String) : int
+  }
+  ' Strategy (deuda)
+  interface EstrategiaDeuda {
+    + calcularDeuda() : double
+  }
+  class DeudaPendienteTotal
+
+  ' Iterator
+  interface IteradorColeccion {
+    + tieneSiguiente() : boolean
+    + siguiente() : Object
+  }
+  class IteradorFacturasCliente
+  class IteradorSuscripcionesActivas
+
+  class Plan
+  class Suscripcion {
+    + pausar() : void
+    + reanudar() : void
+    + cancelar() : void
+    + cambiarPlan(p : Plan) : void
+  }
+  class ContactoCliente
+
+  Cliente "1" -- "1" Suscripcion : paga >
+  Cliente "1" *-- "1..*" ContactoCliente : asociado
+  Plan "1" -- "0..*" Suscripcion : se usa en >
+  Cliente --> EstrategiaDeuda
+  EstrategiaDeuda <|.. DeudaPendienteTotal
+  Cliente --> IteradorFacturasCliente : usa
+  Suscripcion --> IteradorSuscripcionesActivas : usa
+  IteradorColeccion <|.. IteradorFacturasCliente
+  IteradorColeccion <|.. IteradorSuscripcionesActivas
+}
+
+package "Facturación y cobros" {
+  class Factura {
+    + calcularTotal() : double
+    + calcularImpuestos(paisCliente : String) : double
+    + generarPDF() : void
+    + emitir() : void
+    + registrarPago(p : ComprobantePago) : void
+    + marcarEnMora() : void
+  }
+  ' State (factura)
+  interface EstadoFactura
+  class EstadoBorrador
+  class EstadoPendientePago
+  class EstadoPagada
+  class EstadoMora
+
+  ' Strategy (impuestos/total)
+  interface EstrategiaImpuestosTotal {
+    + calcular() : double
+  }
+  class CalculoImpuestosYTotal
+
+  ' Template Method (facturación)
+  abstract class GeneradorProcesoFacturacion {
+    + procesar() : void
+  }
+  class ProcesoFacturaPuntual
+  class ProcesoFacturaRecurrente
+
+  class FacturaRecurrente {
+    + calcularProrrateo() : double
+    + {static} generarMensual(s : Suscripcion) : FacturaRecurrente
+  }
+  ' Strategy (prorrateo)
+  interface EstrategiaProrrateo {
+    + calcularProrrateo() : double
+  }
+  class ProrrateoPorDias
+  class SinProrrateo
+
+  class ComprobantePago {
+    + validar() : boolean
+    + registrarPagoManual(f : Factura) : void
+  }
+  class Recordatorio {
+    + enviar() : boolean
+    + reintentar() : boolean
+  }
+  ' Decorator (recordatorio)
+  interface ComponenteRecordatorio {
+    + preparar() : void
+  }
+  abstract class DecoradorRecordatorio
+  class ConAdjuntoPDFDecorator
+  class ConEnlacePagoDecorator
+
+  Factura <|-- FacturaRecurrente
+  Factura "1" -- "0..*" ComprobantePago : se paga con >
+  Factura "1" -- "0..*" Recordatorio : asociado >
+  Factura --> EstadoFactura
+  EstadoFactura <|.. EstadoBorrador
+  EstadoFactura <|.. EstadoPendientePago
+  EstadoFactura <|.. EstadoPagada
+  EstadoFactura <|.. EstadoMora
+  Factura --> EstrategiaImpuestosTotal
+  EstrategiaImpuestosTotal <|.. CalculoImpuestosYTotal
+  FacturaRecurrente --> EstrategiaProrrateo
+  EstrategiaProrrateo <|.. ProrrateoPorDias
+  EstrategiaProrrateo <|.. SinProrrateo
+  GeneradorProcesoFacturacion <|-- ProcesoFacturaPuntual
+  GeneradorProcesoFacturacion <|-- ProcesoFacturaRecurrente
+  ProcesoFacturaPuntual --> Factura
+  ProcesoFacturaRecurrente --> FacturaRecurrente
+  Recordatorio --> ComponenteRecordatorio
+  ComponenteRecordatorio <|.. DecoradorRecordatorio
+  DecoradorRecordatorio <|-- ConAdjuntoPDFDecorator
+  DecoradorRecordatorio <|-- ConEnlacePagoDecorator
+}
+
+UsuarioOperativo "1" -- "0..*" Aprobacion : pide >
+Administrador "1" -- "0..*" Aprobacion : estudia >
+UsuarioOperativo "1" -- "0..*" Informe : consulta >
+UsuarioOperativo "1" -- "0..*" Incidencia : revisa >
+UsuarioOperativo "1" -- "0..*" Historial : realiza >
+UsuarioOperativo "1" -- "0..*" Cliente : gestiona >
+UsuarioOperativo "1" -- "0..*" Factura : genera >
+UsuarioOperativo "1" -- "0..*" Recordatorio : manda >
+
+Cliente "0..*" -- "1..*" Incidencia : tiene
+Cliente "1" *-- "0..*" Historial : registra
+Cliente "1" -- "0..*" Factura : < le pertenece
+Suscripcion "1" -- "1..*" FacturaRecurrente : genera >
+ContactoCliente "1..*" -- "0..*" Recordatorio : < se envía a
+
+EmitirFacturaComando --> Factura : ejecuta >
+CambiarSuscripcionComando --> Suscripcion : cambia >
+SujetoEvento <|.. Factura
+SujetoEvento <|.. Aprobacion
+SujetoEvento <|.. Incidencia
+SujetoEvento <|.. Cliente
+@enduml

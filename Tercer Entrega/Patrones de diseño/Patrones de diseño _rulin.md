@@ -1,7 +1,5 @@
 # Patrones de diseño – TurbineH
 
-Aquí tienes los **8 patrones de diseño** aplicados al sistema de **TurbineH** (`UsuarioOperativo`, `Administrador`, `Superadministrador`, `Cliente`, `Plan`, `Suscripcion`, `ContactoCliente`, `Factura`, `FacturaRecurrente`, `ComprobantePago`, `Recordatorio`, `Incidencia`, `Aprobacion`, `Informe`, `Historial`). Va en un español B2 claro y fluido, breve en la base y sin referencias a `CU`.
-
 ## 1. Proxy
 - **Problema y patrón:** En TurbineH hay que comprobar permisos, rol y acceso a clientes antes de ejecutar acciones sensibles, y evitar autoaprobaciones. Sin este patrón, habría que repetir muchos `if` de permisos al inicio de cada método. Con `Proxy`, un intermediario valida los permisos antes de delegar en la operación real.
 - **Clases añadidas y funciones:**

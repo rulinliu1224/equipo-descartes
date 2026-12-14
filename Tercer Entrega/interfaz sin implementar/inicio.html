@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TurbineH · Inicio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Newsreader:opsz,wght@6..72,400&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app">
+    <aside class="side">
+      <div class="brand"><span class="logo"><i></i></span> TurbineH</div>
+      <nav class="nav">
+        <a href="inicio.html" class="on"><svg class="ico"><use href="#i-home"></use></svg>Inicio</a>
+        <div class="nav-title">Comercial</div>
+        <a href="clientes.html"><svg class="ico"><use href="#i-users"></use></svg>Clientes</a>
+        <a href="suscripciones.html"><svg class="ico"><use href="#i-repeat"></use></svg>Suscripciones</a>
+        <div class="nav-title">Facturación</div>
+        <a href="facturas.html"><svg class="ico"><use href="#i-file"></use></svg>Facturas</a>
+        <a href="cobros.html"><svg class="ico"><use href="#i-card"></use></svg>Cobros</a>
+        <div class="nav-title">Control</div>
+        <a href="aprobaciones.html"><svg class="ico"><use href="#i-check"></use></svg>Aprobaciones<span class="count">4</span></a>
+        <a href="incidencias.html"><svg class="ico"><use href="#i-alert"></use></svg>Incidencias<span class="count azul">7</span></a>
+        <a href="informes.html"><svg class="ico"><use href="#i-chart"></use></svg>Informes</a>
+        <a href="historial.html"><svg class="ico"><use href="#i-log"></use></svg>Historial</a>
+        <div class="nav-title">Administración</div>
+        <a href="planes.html"><svg class="ico"><use href="#i-layers"></use></svg>Planes</a>
+        <a href="sistema.html"><svg class="ico"><use href="#i-pulse"></use></svg>Estado del sistema</a>
+        <a href="parametros.html"><svg class="ico"><use href="#i-sliders"></use></svg>Parámetros</a>
+        <a href="usuarios.html"><svg class="ico"><use href="#i-shield"></use></svg>Usuarios y permisos</a>
+        <a href="ajustes.html"><svg class="ico"><use href="#i-gear"></use></svg>Ajustes</a>
+      </nav>
+      <div class="side-foot">
+        <div class="avatar">RL</div>
+        <div> <b>Rulin Lin</b> <small>Superadministrador</small></div>
+        <a class="icon-btn salir" title="Cerrar sesión" href="index.html">
+          <svg class="ico"><use href="#i-out"></use></svg>
+        </a>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="top">
+        <div class="search-wrap">
+          <label class="search">
+            <svg class="ico"><use href="#i-search"></use></svg>
+            <input placeholder="Buscar clientes, facturas…" autocomplete="off">
+            <kbd>Ctrl K</kbd>
+          </label>
+        </div>
+        <div class="spacer"></div>
+        <div class="anchor">
+          <button class="icon-btn" title="Notificaciones">
+            <svg class="ico"><use href="#i-bell"></use></svg>
+            <span class="dot"></span>
+          </button>
+        </div>
+        <div class="anchor">
+          <button class="btn blue"><svg class="ico s16"><use href="#i-plus"></use></svg>Crear</button>
+        </div>
+      </header>
+      <main class="content">
+        <section id="vista">
+          <div class="head">
+            <div><h1>Buenos días, Rulin</h1><p>Resumen de facturación · diciembre 2026</p></div>
+            <div class="actions">
+              <button class="btn ghost" data-lista="facturas"><svg class="ico s16"><use href="#i-down"></use></svg>Exportar</button>
+              <button class="btn"><svg class="ico s16"><use href="#i-plus"></use></svg>Nueva factura</button>
+            </div>
+          </div>
+          <div class="kpis">
+            <div class="card kpi"> <div class="lbl">Facturado este mes</div> <div class="val">16.335&nbsp;€</div><span class="delta down">↓ 2,2 %</span><small>vs. mes anterior</small></div>
+            <div class="card kpi"> <div class="lbl">Pendiente de cobro</div> <div class="val">11.979&nbsp;€</div><span class="delta flat">14 facturas</span><small>dentro de plazo</small></div>
+            <div class="card kpi"> <div class="lbl">En mora</div> <div class="val">7.623&nbsp;€</div><span class="delta down">4 clientes</span><small>6 facturas vencidas</small></div>
+            <div class="card kpi"> <div class="lbl">Clientes activos</div> <div class="val">21</div><span class="delta up">↑ 2</span><small>altas este mes</small></div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-h">
+                <h3>Facturación vs. cobros</h3>
+                <div class="legend">
+                  <span><i class="azul"></i>Facturado</span>
+                  <span><i class="negro"></i>Cobrado</span>
+                </div>
+              </div>
+              <div class="card-b chart-wrap">
+                <svg class="chart" viewBox="0 0 700 230" preserveAspectRatio="none">
+                  <line x1="40" x2="700" y1="200" y2="200" stroke="#17171730"></line>
+                  <text x="0" y="204">0</text>
+                  <line x1="40" x2="700" y1="155" y2="155" stroke="#17171712"></line>
+                  <text x="0" y="159">5k</text>
+                  <line x1="40" x2="700" y1="110" y2="110" stroke="#17171712"></line>
+                  <text x="0" y="114">10k</text>
+                  <line x1="40" x2="700" y1="65" y2="65" stroke="#17171712"></line>
+                  <text x="0" y="69">15k</text>
+                  <line x1="40" x2="700" y1="20" y2="20" stroke="#17171712"></line>
+                  <text x="0" y="24">20k</text>
+                  <rect x="58.25" y="49.87613000000002" width="22" height="150.12386999999998" rx="3" fill="#1976fe">
+                    <title>mayo 2026 · facturado 16.680&nbsp;€</title>
+                  </rect>
+                  <rect x="82.25" y="49.87613000000002" width="22" height="150.12386999999998" rx="3" fill="#171717">
+                    <title>mayo 2026 · cobrado 16.680&nbsp;€</title>
+                  </rect>
+                  <text x="81.25" y="220" text-anchor="middle">May</text>
+                  <rect x="140.75" y="46.77769999999998" width="22" height="153.22230000000002" rx="3" fill="#1976fe">
+                    <title>junio 2026 · facturado 17.025&nbsp;€</title>
+                  </rect>
+                  <rect x="164.75" y="46.77769999999998" width="22" height="153.22230000000002" rx="3" fill="#171717">
+                    <title>junio 2026 · cobrado 17.025&nbsp;€</title>
+                  </rect>
+                  <text x="163.75" y="220" text-anchor="middle">Jun</text>
+                  <rect x="223.25" y="39.917" width="22" height="160.083" rx="3" fill="#1976fe">
+                    <title>julio 2026 · facturado 17.787&nbsp;€</title>
+                  </rect>
+                  <rect x="247.25" y="39.917" width="22" height="160.083" rx="3" fill="#171717">
+                    <title>julio 2026 · cobrado 17.787&nbsp;€</title>
+                  </rect>
+                  <text x="246.25" y="220" text-anchor="middle">Jul</text>
+                  <rect x="305.75" y="39.917" width="22" height="160.083" rx="3" fill="#1976fe">
+                    <title>agosto 2026 · facturado 17.787&nbsp;€</title>
+                  </rect>
+                  <rect x="329.75" y="39.917" width="22" height="160.083" rx="3" fill="#171717">
+                    <title>agosto 2026 · cobrado 17.787&nbsp;€</title>
+                  </rect>
+                  <text x="328.75" y="220" text-anchor="middle">Ago</text>
+                  <rect x="388.25" y="39.917" width="22" height="160.083" rx="3" fill="#1976fe">
+                    <title>septiembre 2026 · facturado 17.787&nbsp;€</title>
+                  </rect>
+                  <rect x="412.25" y="39.917" width="22" height="160.083" rx="3" fill="#171717">
+                    <title>septiembre 2026 · cobrado 17.787&nbsp;€</title>
+                  </rect>
+                  <text x="411.25" y="220" text-anchor="middle">Sep</text>
+                  <rect x="470.75" y="39.917" width="22" height="160.083" rx="3" fill="#1976fe">
+                    <title>octubre 2026 · facturado 17.787&nbsp;€</title>
+                  </rect>
+                  <rect x="494.75" y="51.35149999999999" width="22" height="148.6485" rx="3" fill="#171717">
+                    <title>octubre 2026 · cobrado 16.517&nbsp;€</title>
+                  </rect>
+                  <text x="493.75" y="220" text-anchor="middle">Oct</text>
+                  <rect x="553.25" y="49.71800000000002" width="22" height="150.28199999999998" rx="3" fill="#1976fe">
+                    <title>noviembre 2026 · facturado 16.698&nbsp;€</title>
+                  </rect>
+                  <rect x="577.25" y="106.89049999999999" width="22" height="93.10950000000001" rx="3" fill="#171717">
+                    <title>noviembre 2026 · cobrado 10.346&nbsp;€</title>
+                  </rect>
+                  <text x="576.25" y="220" text-anchor="middle">Nov</text>
+                  <rect x="635.75" y="52.985000000000014" width="22" height="147.015" rx="3" fill="#1976fe">
+                    <title>diciembre 2026 · facturado 16.335&nbsp;€</title>
+                  </rect>
+                  <rect x="659.75" y="160.796" width="22" height="39.20400000000001" rx="3" fill="#171717">
+                    <title>diciembre 2026 · cobrado 4.356&nbsp;€</title>
+                  </rect>
+                  <text x="658.75" y="220" text-anchor="middle">Dic</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-h"><h3>Estado de las facturas</h3></div>
+              <div class="card-b">
+                <div class="donut-wrap">
+                  <svg class="donut" viewBox="0 0 120 120" width="150" height="150">
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#edf4ff" stroke-width="14"></circle>
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#1976fe" stroke-width="14" stroke-dasharray="195.79216150759612 93.23436262266483" stroke-dashoffset="0" transform="rotate(-90 60 60)"></circle>
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#171717" stroke-width="14" stroke-dasharray="65.26405383586537 223.7624702943956" stroke-dashoffset="-195.79216150759612" transform="rotate(-90 60 60)"></circle>
+                    <circle cx="60" cy="60" r="46" fill="none" stroke="#d6453d" stroke-width="14" stroke-dasharray="27.970308786799446 261.05621534346153" stroke-dashoffset="-261.0562153434615" transform="rotate(-90 60 60)"></circle>
+                    <text x="60" y="60" text-anchor="middle" class="donut-center">62</text>
+                    <text x="60" y="76" text-anchor="middle" class="donut-sub">últimos 3 meses</text>
+                  </svg>
+                  <ul class="donut-list">
+                    <li><span><i style="background:#1976fe"></i>Cobradas</span><span>42 · 68 %</span></li>
+                    <li><span><i style="background:#171717"></i>Pendientes</span><span>14 · 23 %</span></li>
+                    <li><span><i style="background:#d6453d"></i>En mora</span><span>6 · 10 %</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <div class="card-h"><h3>Facturas recientes</h3><a href="facturas.html">Ver todas</a></div>
+              <div class="card-tabla">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Nº</th>
+                      <th>Cliente</th>
+                      <th>Fecha</th>
+                      <th class="num">Importe</th>
+                      <th>Estado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr data-ir="factura.html">
+                      <td>F-2026-0245</td>
+                      <td>
+                        <div class="who"> <div class="avatar">CA</div> <div>Consultora Aurora</div></div>
+                      </td>
+                      <td>01 dic</td>
+                      <td class="num">1.089,00&nbsp;€</td>
+                      <td><span class="tag pend">Pendiente</span></td>
+                    </tr>
+                    <tr data-ir="factura.html">
+                      <td>F-2026-0244</td>
+                      <td>
+                        <div class="who"> <div class="avatar">TM</div> <div>Taller Mecánico Ruiz</div></div>
+                      </td>
+                      <td>01 dic</td>
+                      <td class="num">544,50&nbsp;€</td>
+                      <td><span class="tag pend">Pendiente</span></td>
+                    </tr>
+                    <tr data-ir="factura.html">
+                      <td>F-2026-0243</td>
+                      <td>
+                        <div class="who"> <div class="avatar">LC</div> <div>Librería Cervantes</div></div>
+                      </td>
+                      <td>01 dic</td>
+                      <td class="num">181,50&nbsp;€</td>
+                      <td><span class="tag pend">Pendiente</span></td>
+                    </tr>
+                    <tr data-ir="factura.html">
+                      <td>F-2026-0242</td>
+                      <td>
+                        <div class="who"> <div class="avatar">FC</div> <div>Farmacia Central 24</div></div>
+                      </td>
+                      <td>01 dic</td>
+                      <td class="num">181,50&nbsp;€</td>
+                      <td><span class="tag ok">Cobrada</span></td>
+                    </tr>
+                    <tr data-ir="factura.html">
+                      <td>F-2026-0241</td>
+                      <td>
+                        <div class="who"> <div class="avatar">CI</div> <div>Constructora Iberia</div></div>
+                      </td>
+                      <td>01 dic</td>
+                      <td class="num">2.541,00&nbsp;€</td>
+                      <td><span class="tag pend">Pendiente</span></td>
+                    </tr>
+                    <tr data-ir="factura.html">
+                      <td>F-2026-0240</td>
+                      <td>
+                        <div class="who"> <div class="avatar">FP</div> <div>Floristería Primavera</div></div>
+                      </td>
+                      <td>01 dic</td>
+                      <td class="num">181,50&nbsp;€</td>
+                      <td><span class="tag pend">Pendiente</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-h"><h3>Aprobaciones</h3><a href="aprobaciones.html">Ver</a></div>
+              <div class="card-b">
+                <ul class="list">
+                  <li>
+                    <div class="grow"><b>Emisión de factura</b><span>Academia Nova</span></div>
+                    <div class="mini">
+                      <button class="no" title="Rechazar">
+                        <svg class="ico s14"><use href="#i-x"></use></svg>
+                      </button>
+                      <button class="yes" title="Aprobar">
+                        <svg class="ico s14"><use href="#i-check"></use></svg>
+                      </button>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="grow"><b>Cambio de tarifa</b><span>Grupo Bravo S.A.</span></div>
+                    <div class="mini">
+                      <button class="no" title="Rechazar">
+                        <svg class="ico s14"><use href="#i-x"></use></svg>
+                      </button>
+                      <button class="yes" title="Aprobar">
+                        <svg class="ico s14"><use href="#i-check"></use></svg>
+                      </button>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="grow"><b>Descuento</b><span>Clínica Vidal</span></div>
+                    <div class="mini">
+                      <button class="no" title="Rechazar">
+                        <svg class="ico s14"><use href="#i-x"></use></svg>
+                      </button>
+                      <button class="yes" title="Aprobar">
+                        <svg class="ico s14"><use href="#i-check"></use></svg>
+                      </button>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-h"><h3>Actividad</h3><a href="historial.html">Ver</a></div>
+              <div class="card-b">
+                <ul class="list tl">
+                  <li>
+                    <div class="grow"><b>Inició sesión</b><span>Rulin Lin</span></div>
+                    <small>09 dic · 10:30</small>
+                  </li>
+                  <li>
+                    <div class="grow"><b>Pago recibido de F-2026-0231 (Transferencia)</b><span>Bufete Herrera &amp; Asociados</span></div>
+                    <small>09 dic · 12:00</small>
+                  </li>
+                  <li>
+                    <div class="grow"><b>Pago recibido de F-2026-0235 (Tarjeta (Stripe))</b><span>Inmobiliaria Duero</span></div>
+                    <small>09 dic · 12:00</small>
+                  </li>
+                  <li>
+                    <div class="grow"><b>Pago recibido de F-2026-0236 (Domiciliación SEPA)</b><span>Gimnasio Titán</span></div>
+                    <small>09 dic · 12:00</small>
+                  </li>
+                  <li>
+                    <div class="grow"><b>Guardó el borrador BR-0001</b><span>Grupo Bravo S.A.</span></div>
+                    <small>09 dic · 09:41</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- iconos de esta pantalla -->
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6"/><path d="M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h7"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.3 3 7.4 7.5 9 4.5-1.6 7.5-4.7 7.5-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 4 8.5 4.5L12 13 3.5 8.5z"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12"/><path d="m7 12 5 5 5-5"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5"/><path d="M12 17.2v.1"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4H5v16h5"/><path d="M15 8l4 4-4 4"/><path d="M19 12H9"/></symbol>
+    <symbol id="i-log" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8.5 9h7M8.5 13h7M8.5 17h4"/></symbol>
+  </svg>
+
+  <script src="unir.js"></script>
+</body>
+</html>

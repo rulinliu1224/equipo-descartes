@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TurbineH · Grupo Bravo S.A.</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&amp;family=Newsreader:opsz,wght@6..72,400&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app">
+    <aside class="side">
+      <div class="brand"><span class="logo"><i></i></span> TurbineH</div>
+      <nav class="nav">
+        <a href="inicio.html"><svg class="ico"><use href="#i-home"></use></svg>Inicio</a>
+        <div class="nav-title">Comercial</div>
+        <a href="clientes.html" class="on"><svg class="ico"><use href="#i-users"></use></svg>Clientes</a>
+        <a href="suscripciones.html"><svg class="ico"><use href="#i-repeat"></use></svg>Suscripciones</a>
+        <div class="nav-title">Facturación</div>
+        <a href="facturas.html"><svg class="ico"><use href="#i-file"></use></svg>Facturas</a>
+        <a href="cobros.html"><svg class="ico"><use href="#i-card"></use></svg>Cobros</a>
+        <div class="nav-title">Control</div>
+        <a href="aprobaciones.html"><svg class="ico"><use href="#i-check"></use></svg>Aprobaciones<span class="count">4</span></a>
+        <a href="incidencias.html"><svg class="ico"><use href="#i-alert"></use></svg>Incidencias<span class="count azul">7</span></a>
+        <a href="informes.html"><svg class="ico"><use href="#i-chart"></use></svg>Informes</a>
+        <a href="historial.html"><svg class="ico"><use href="#i-log"></use></svg>Historial</a>
+        <div class="nav-title">Administración</div>
+        <a href="planes.html"><svg class="ico"><use href="#i-layers"></use></svg>Planes</a>
+        <a href="sistema.html"><svg class="ico"><use href="#i-pulse"></use></svg>Estado del sistema</a>
+        <a href="parametros.html"><svg class="ico"><use href="#i-sliders"></use></svg>Parámetros</a>
+        <a href="usuarios.html"><svg class="ico"><use href="#i-shield"></use></svg>Usuarios y permisos</a>
+        <a href="ajustes.html"><svg class="ico"><use href="#i-gear"></use></svg>Ajustes</a>
+      </nav>
+      <div class="side-foot">
+        <div class="avatar">RL</div>
+        <div> <b>Rulin Lin</b> <small>Superadministrador</small></div>
+        <a class="icon-btn salir" title="Cerrar sesión" href="index.html">
+          <svg class="ico"><use href="#i-out"></use></svg>
+        </a>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="top">
+        <div class="search-wrap">
+          <label class="search">
+            <svg class="ico"><use href="#i-search"></use></svg>
+            <input placeholder="Buscar clientes, facturas…" autocomplete="off">
+            <kbd>Ctrl K</kbd>
+          </label>
+        </div>
+        <div class="spacer"></div>
+        <div class="anchor">
+          <button class="icon-btn" title="Notificaciones">
+            <svg class="ico"><use href="#i-bell"></use></svg>
+            <span class="dot"></span>
+          </button>
+        </div>
+        <div class="anchor">
+          <button class="btn blue"><svg class="ico s16"><use href="#i-plus"></use></svg>Crear</button>
+        </div>
+      </header>
+      <main class="content">
+        <section id="vista">
+          <div class="crumb">
+            <a href="clientes.html">Clientes</a>
+            <span>/</span>
+            <span class="actual">Grupo Bravo S.A.</span>
+          </div>
+          <div class="detail-head">
+            <div class="avatar">GB</div>
+            <div>
+              <h1>Grupo Bravo S.A.</h1>
+              <p><span class="tag ok">Activo</span><span>Plan Business · cliente desde 03 jun 2025</span></p>
+            </div>
+            <div class="actions">
+              <button class="btn ghost"><svg class="ico s16"><use href="#i-alert"></use></svg>Registrar incidencia</button>
+              <button class="btn ghost"><svg class="ico s16"><use href="#i-repeat"></use></svg>Gestionar suscripción</button>
+              <button class="btn blue"><svg class="ico s16"><use href="#i-plus"></use></svg>Nueva factura</button>
+            </div>
+          </div>
+          <div class="tabs">
+            <a href="cliente.html">Resumen</a>
+            <a href="cliente-facturas.html">Facturas<sup>20</sup></a>
+            <a href="cliente-contactos.html">Contactos<sup>2</sup></a>
+            <a href="cliente-incidencias.html">Incidencias<sup>1</sup></a>
+            <a class="on" href="cliente-historial.html">Historial<sup>41</sup></a>
+          </div>
+          <div>
+            <div class="cols-h">
+              <div class="card">
+                <div class="card-h">
+                  <h3>Historial de Grupo Bravo S.A.</h3>
+                  <span class="muted">41 entradas</span>
+                </div>
+                <div class="toolbar sin-linea">
+                  <div class="chips varias-lineas">
+                    <span class="chip on">Todo</span>
+                    <span class="chip">Comentarios</span>
+                    <span class="chip">Facturación</span>
+                    <span class="chip">Suscripción</span>
+                    <span class="chip">Incidencias</span>
+                    <span class="chip">Aprobaciones</span>
+                    <span class="chip">Datos</span>
+                  </div>
+                </div>
+                <div class="card-b">
+                  <ul class="hist">
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Guardó el borrador BR-0001</div>
+                        <div class="h-meta">Javier Antón<small>09 dic · 09:41</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-aprobacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Solicitó cambio de tarifa (900 → 950 €)</div>
+                        <div class="h-meta">Javier Antón<small>09 dic · 08:20</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-coment">
+                      <div class="avatar">JA</div>
+                      <div class="h-body">
+                        <div class="h-meta"><b>Javier Antón</b> · comentario<small>04 dic · 15:20</small></div>
+                        <div class="h-text">Quieren revisar la tarifa a final de año; pendiente de propuesta.</div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0228 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 dic · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0207 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>04 nov · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0207 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 nov · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0185 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>07 oct · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0185 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 oct · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0163 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>11 sep · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0163 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 sep · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0141 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>10 ago · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0141 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 ago · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0119 (Tarjeta (Stripe))</div>
+                        <div class="h-meta">Sistema<small>04 jul · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0119 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 jul · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0097 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>03 jun · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0097 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 jun · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0076 (Tarjeta (Stripe))</div>
+                        <div class="h-meta">Sistema<small>05 may · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0076 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 may · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0056 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>10 abr · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0056 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 abr · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0037 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>06 mar · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0037 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 mar · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0019 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>03 feb · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0019 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 feb · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2026-0002 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>06 ene · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2026-0002 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 ene · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0093 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>08 dic 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0093 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 dic 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0078 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>10 nov 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0078 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 nov 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0064 (Tarjeta (Stripe))</div>
+                        <div class="h-meta">Sistema<small>04 oct 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0064 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 oct 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0051 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>04 sep 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0051 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 sep 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0040 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>06 ago 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0040 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 ago 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0030 (Transferencia)</div>
+                        <div class="h-meta">Sistema<small>05 jul 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0030 (1089,00 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>01 jul 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Pago recibido de F-2025-0027 (Domiciliación SEPA)</div>
+                        <div class="h-meta">Sistema<small>12 jun 2025 · 12:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-suscripcion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Dio de alta al cliente</div>
+                        <div class="h-meta">Javier Antón<small>03 jun 2025 · 09:00</small></div>
+                      </div>
+                    </li>
+                    <li class="h-item h-facturacion">
+                      <i class="h-dot"></i>
+                      <div class="h-body">
+                        <div class="h-text">Se emitió la factura F-2025-0027 (1016,40 €) y se envió por email</div>
+                        <div class="h-meta">Sistema<small>03 jun 2025 · 08:00</small></div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="card comment-box">
+                <div class="card-h"><h3>Añadir comentario</h3></div>
+                <div class="card-b">
+                  <textarea rows="5" placeholder="Anota una llamada, un acuerdo con el cliente, una duda… Quedará guardado en su historial."></textarea>
+                  <button class="btn blue mt10"><svg class="ico s16"><use href="#i-plus"></use></svg>Añadir al historial</button>
+                  <p class="seg-note">Todo lo que ocurre con el cliente (facturas, pagos, cambios de suscripción, incidencias) se registra aquí automáticamente.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- iconos de esta pantalla -->
+  <svg width="0" height="0" style="position:absolute">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6"/><path d="M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h7"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.3 3 7.4 7.5 9 4.5-1.6 7.5-4.7 7.5-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 4 8.5 4.5L12 13 3.5 8.5z"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.2"/><circle cx="8" cy="17" r="2.2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5"/><path d="M12 17.2v.1"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4H5v16h5"/><path d="M15 8l4 4-4 4"/><path d="M19 12H9"/></symbol>
+    <symbol id="i-log" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8.5 9h7M8.5 13h7M8.5 17h4"/></symbol>
+  </svg>
+
+  <script src="unir.js"></script>
+</body>
+</html>
